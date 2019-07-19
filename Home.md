@@ -1,6 +1,7 @@
-The repository contains the open source API implementation of RESTful web services for AI end-terminal. It serves for major two purposes,
- -Scrapping: Host is requested for information.
- -Injection: Host information is updated( e.g. create, delete, etc)
+AIWebService 
+
+The repository contains the open source API implementation of RESTful web services for AI end-terminal. It serves for major two purposes, (a),Scrapping: Host is requested for information,
+(b), Injection: Host information is updated( e.g. create, delete, etc)
 
 Example Scenario
 
